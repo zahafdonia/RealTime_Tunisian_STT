@@ -1,0 +1,15 @@
+streamlit
+fastapi
+uvicorn
+pydub
+soundfile
+librosa
+torch
+faster-whisper
+transformers
+sentencepiece
+accelerate
+peft
+datasets
+scikit-learn
+python-dotenv
